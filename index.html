@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our 2026</title>
+<meta name="claude:search" content="A romantic year-in-review page for a partner with tap-to-open parts: photo memories, a slideshow with soft music, a video, an animated letter and a question about forever.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Caveat:wght@600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);color-scheme:dark;background:#1d1640}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(#fff5 1px,transparent 1.5px) 0 0/70px 90px,#1d1640;color:#fff4ee;font:1.05rem/1.6 Fraunces,Georgia,serif;text-align:center;overflow-x:hidden}
+section{max-width:520px;margin:auto;padding:32px 20px 60px}
+section:not(.on){display:none}
+h1{font-size:clamp(3rem,15vw,5rem);line-height:1.05;margin:40px 0 8px}
+h2{font-size:1.9rem;line-height:1.25}
+button{font:600 1.05rem Fraunces,serif;border:0;border-radius:99px;padding:13px 24px;margin:6px;background:#ff7a9c;color:#2a0d1a;cursor:pointer}
+.menu button{display:block;width:100%;margin:12px 0;background:#fffaf3}
+figure{margin:0 auto 44px;background:#fffaf3;color:#35243f;padding:10px;transform:rotate(-2deg);box-shadow:0 14px 30px #0008}
+figure:nth-of-type(even){transform:rotate(2deg)}
+img,video{display:block;width:100%}
+figcaption,.hand{font:600 1.5rem/1.35 Caveat,cursive}
+#stage{position:relative;height:62vh}
+#stage img{position:absolute;inset:0;height:100%;object-fit:contain;opacity:0;transform:scale(.94);transition:opacity 1.2s,transform 4.5s}
+#stage img.show{opacity:1;transform:scale(1)}
+#letter p{opacity:0;transition:opacity 1.5s}
+#letter.on p.in{opacity:1}
+#yes{display:none;color:#ffd27d;font-size:2rem}
+.heart{position:fixed;bottom:-40px;font-size:1.8rem;pointer-events:none;animation:up 3.5s ease-in forwards}
+@keyframes up{to{transform:translateY(-110vh);opacity:0}}
+
+:root{color-scheme:light;background:#a80f2a}
+body{background:linear-gradient(135deg,#7d061c,#d5173a,#8e0a22,#e8395a);background-size:300% 300%;animation:flow 10s ease infinite;color:#fff;min-height:100%}
+h1,h2{text-shadow:0 0 12px #fff,0 0 30px #ff8da0}
+button,.song{background:#fff;color:#b00f2d;animation:glow 2s ease-in-out infinite alternate}
+.menu button{background:#fff}
+.song{display:inline-block;border-radius:99px;padding:12px 22px;margin:8px;text-decoration:none;font-weight:600}
+figure{background:#fff;color:#a80f2a;box-shadow:0 0 24px #fff9}
+.pop{opacity:0;scale:.6;translate:0 40px;transition:opacity .6s,scale .7s cubic-bezier(.3,1.6,.5,1),translate .7s}
+.pop.in{opacity:1;scale:1;translate:0}
+#yes{color:#fff}
+.float{position:fixed;bottom:-30px;pointer-events:none;color:#fff;text-shadow:0 0 10px #fff;animation:up 7s linear forwards;z-index:5}
+@keyframes flow{50%{background-position:100% 100%}}
+@keyframes glow{to{box-shadow:0 0 22px 5px #ffffffaa}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.float{display:none}}
+
+:root{background:#2e0208;color-scheme:dark}
+body{background:radial-gradient(#fff6 1px,transparent 1.6px) 0 0/83px 97px,radial-gradient(#ffc9c955 1px,transparent 1.5px) 31px 47px/131px 113px,radial-gradient(circle at 50% 35%,#6d0614,#2e0208 75%);background-size:83px 97px,131px 113px,100% 100%;animation:none}
+h1,h2,.hand,figcaption{font-family:"Dancing Script",Caveat,cursive}
+h1,h2{color:#ffeae6;text-shadow:0 0 14px #ff6b7d}
+figure{background:#fff7f2;color:#7a0618;box-shadow:0 0 22px #ff4d6666}
+button{background:#b30f27;color:#fff;border:1px solid #ffd9d9aa}
+.menu button{background:#8f0b20;color:#fff}
+#env{display:block;position:relative;width:min(320px,86vw);aspect-ratio:3/2;margin:50px auto 24px;padding:0;border:0;border-radius:6px;background:#9c0d22;rotate:-7deg;animation:bob 3s ease-in-out infinite alternate;box-shadow:0 18px 40px #000a,0 0 34px #ff335566}
+#env i{position:absolute;inset:0 0 40% 0;background:#b81330;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s}
+#env b{position:absolute;left:50%;top:60%;translate:-50% -50%;width:68px;height:68px;border-radius:50%;background:radial-gradient(#fff3dc,#cdb28a);color:#8a6a45;font:600 2.2rem/68px "Dancing Script",cursive;box-shadow:0 0 0 5px #d9c09a,0 0 24px #ffe2b0}
+#env.open{animation:none;scale:1.15;transition:scale .8s}
+#env.open i{transform:rotateX(180deg)}
+.hint{font:600 1.4rem "Dancing Script",cursive}
+@keyframes bob{to{translate:0 -14px}}
+</style></head><body>
+<section class="on" id="gate"><h2>Ambottyy,<br>will you be mine forever?</h2>
+<button id="env" aria-label="Open the envelope"><i></i><b>K</b></button><p class="hint">tap the seal, my ponna</p></section>
+<section id="home"><h1>Ambottyy,<br>our 2026</h1><p>My ponna, this whole year was sweeter because of you.</p>
+<figure><img src="562.jpg" alt="Us at sunset on the beach"></figure>
+<div class="menu"><button data-go="recap">📸 1. Our 2026 recap</button><button data-go="videos">🎬 2. Us, moving</button><button data-go="show">✨ 3. Things I never want to forget</button><button data-go="letter">💌 4. A letter from my heart</button><button data-go="ask">💍 5. One last question</button></div></section>
+<section id="recap"><button data-go="home">Back</button><h2>Our 2026</h2></section>
+<section id="videos"><button data-go="home">Back</button><h2>Us, moving</h2><video src="video.mp4" controls playsinline preload="metadata"></video><button data-go="show">Next</button></section>
+<section id="show"><button data-go="home">Back</button><h2>Things I never want to forget</h2><div id="stage"></div><p class="hand" id="msg"></p><button data-go="letter">Next</button></section>
+<section id="letter"><button data-go="home">Back</button><h2>A letter from my heart</h2><div class="hand">
+<p>My dearest ambuuu,</p><p>You are my favourite part of every day, the silly ones and the quiet ones.</p><p>With you I can make faces, laugh too loud and just be myself.</p><p>I want to walk beside you into every year, with more sunrises, more mirror selfies and a home where we both feel safe.</p><p>With love,<br>Kunja ❤️</p></div><button data-go="ask">Next</button></section>
+<section id="ask"><button data-go="home">Back</button><figure><img src="546.jpg" alt="Us smiling at each other"></figure>
+<p>2026 gave me beautiful memories. But I don’t want our story to end here. I want to make 2027, 2028, and every year after that ours.</p><h2>My ponna, will you give us a forever? ❤️</h2><button class="yes">Yes ❤️</button><button class="yes">Yes, forever 💍</button><p class="hand" id="yes" role="status">Here’s to our good start. You and me, ambottyy.<br>With love, Kunja</p></section>
+<script>
+const $=s=>document.querySelector(s);
+[[558,"Made to match, my ponna"],[559,"Your hug is my home"],[560,"Golden light on my favourite face"],[562,"Sunrise with you"],[561,"My shoulder is yours, always"],[551,"Silly with you, happy with you"],[552,"Even our pouts match, ambuuu"],[554,"I always want to match with you"],[533,"Every mirror should have us"],[547,"One kiss is never enough"]].forEach(([n,t])=>$("#recap").insertAdjacentHTML("beforeend",`<figure><img loading="lazy" src="${n}.jpg" alt="${t}"><figcaption>${t}</figcaption></figure>`));
+$("#recap").insertAdjacentHTML("beforeend",'<button data-go="videos">Next</button>');
+const slides=[[553,"My reason to smile"],[556,"I love your crazy too"],[532,"Flowers, but you’re prettier"],[550,"Every cafe tastes better with you"],[555,"In the dark, you’re my light"],[548,"Standing beside you, my favourite place"],[546,"The way you look at me, ambottyy"]];
+slides.forEach(([n,t])=>$("#stage").insertAdjacentHTML("beforeend",`<img src="${n}.jpg" alt="${t}">`));
+let i=0,timer,ctx,tune;
+function slide(){const a=$("#stage").children;[...a].forEach((e,k)=>e.classList.toggle("show",k===i));$("#msg").textContent=slides[i][1];i=(i+1)%a.length}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const p=b.dataset.go;
+if(p){$("video").pause();clearInterval(timer);document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===p));scrollTo(0,0);
+if(p==="show"){i=0;slide();timer=setInterval(slide,4000)}
+document.querySelectorAll("#letter p").forEach((x,k)=>{x.classList.remove("in");if(p==="letter")setTimeout(()=>x.classList.add("in"),300+k*1500)})}
+if(b.className==="yes"){$("#yes").style.display="block";for(let k=0;k<30;k++){const h=document.createElement("span");h.className="heart";h.textContent="❤️";h.style.left=Math.random()*95+"vw";h.style.animationDelay=Math.random()*1.5+"s";document.body.append(h);setTimeout(()=>h.remove(),5500)}}});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle("in",e.isIntersecting)));
+document.querySelectorAll("h1,h2,section>p,figure,.menu button,video").forEach(e=>{e.classList.add("pop");io.observe(e)});
+setInterval(()=>{const h=document.createElement("span");h.className="float";h.textContent=Math.random()<.6?"♥":"✦";h.style.left=Math.random()*95+"vw";h.style.fontSize=14+Math.random()*20+"px";document.body.append(h);setTimeout(()=>h.remove(),7000)},600);
+$("#env").onclick=function(){this.classList.add("open");setTimeout(()=>{$("#gate").classList.remove("on");$("#home").classList.add("on");scrollTo(0,0)},1100)};
+</script></body></html>
